@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angel Wings Surprise for Rima</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght=500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- واجهة الترحيب والتحقق من كلمة السر -->
+    <div id="welcome-overlay" class="welcome-overlay">
+        <div class="welcome-box">
+            <i class="fas fa-butterfly butterfly-main-icon"></i>
+            <h2>مفاجأة خاصة من ضياء إلى:</h2>
+            <h1 class="target-name">ريــمــا 🌸</h1>
+            <p>لأرق بنت تعشق الفراشات والورود في العالم 🦋✨</p>
+
+            <!-- حقل إدخال كلمة السر والتحقق -->
+            <div class="password-wrapper">
+                <input type="password" id="passwordInput" placeholder="أدخلي كلمة السر لفتح الهدية..."
+                    autocomplete="off">
+                <p id="errorMsg" class="error-msg">كلمة السر غير صحيحة، حاولي مجدداً! ❌</p>
+            </div>
+
+            <button id="startBtn" class="start-btn">افتح الهدية السحرية 🎁</button>
+        </div>
+    </div>
+
+    <!-- حاوية المكتوب (مع أجنحة الملاك البيضاء الحقيقية ثلاثية الأبعاد) -->
+    <div id="envelope-container" class="envelope-container">
+        <div class="envelope-wrapper">
+            <div id="cat-envelope" class="cat-envelope">
+
+                <!-- أجنحة الملاك الواقعية المتداخلة خلف المكتوب -->
+                <div class="angel-wings">
+                    <div class="wing left-angel-wing"></div>
+                    <div class="wing right-angel-wing"></div>
+                </div>
+
+                <!-- تفاصيل الزينة الكيوت على الظرف -->
+                <div class="envelope-deco">
+                    <div class="deco-wing left"></div>
+                    <div class="deco-wing right"></div>
+                    <div class="deco-center-heart"></div>
+                </div>
+                <div class="flap"></div>
+                <div class="pocket"></div>
+
+                <!-- الرسالة بداخل المكتوب مخصصة لـ ريما -->
+                <div class="letter">
+                    <div class="letter-text">
+                        <h3>إلى الغالية ريما 🦋💖</h3>
+                        <p>لأنكِ شخص مميز جداً، ولأنكِ تشبهين الفراشات في رقتها والورود في عبيرها، أحببت أن أصنع لكِ هذه
+                            المفاجأة الوردية التي تشبه نقاء قلبك ولطافتك.</p>
+                        <p class="signature">كل الحب, من: ضياء ✨</p>
+
+                        <!-- لوجو إنستغرام فقط بدون كلمات مربوط بالرابط المطلوب -->
+                        <a href="https://www.instagram.com/rema_dokhi" target="_blank" class="instagram-inner-logo">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- حاوية الفراشات والورود الطائرة -->
+    <div id="butterflies-container"></div>
+
+    <!-- العنوان العلوي المضيء باسم ريما -->
+    <div id="flower-title" class="flower-title-container">
+        <h1 class="glowing-text">أحـــلـــى ريــمــا 🦋💗</h1>
+    </div>
+
+    <!-- حقل الأنيميشن الوردي السحري خلف المكتوب -->
+    <div class="ground">
+        <div class="flower-container"></div>
+        <div class="flower-container"></div>
+        <div class="flower-container"></div>
+        <div class="flower-container"></div>
+        <div class="flower-container"></div>
+        <div class="flower-container"></div>
+        <div class="flower-container"></div>
+        <div class="flower-container"></div>
+        <div class="flower-container"></div>
+        <div class="flower-container"></div>
+    </div>
+
+    <!-- وسم تشغيل الموسيقى تلقائياً عند فتح المكتوب -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
